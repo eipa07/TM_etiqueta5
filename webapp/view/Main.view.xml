@@ -1,0 +1,147 @@
+<mvc:View controllerName="cuprum.zetiqueta5.controller.Main"
+   xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m"
+>
+    <Page
+        id="page"
+        title="{i18n>title}"
+    >
+        <content>
+            <IconTabBar
+                id="idTabBar"
+                class="sapUiResponsiveMargin"
+                expandable="false"
+            >
+                <!-- Reimpresión -->
+                <items>
+                    <IconTabFilter
+                        text="{i18n>tabReimpresion}"
+                        key="reimpresion"
+                    >
+                        <VBox class="sapUiSmallMargin">
+                            <Label
+                                text="{i18n>labelFolio}"
+                                labelFor="reimpFolio"
+                            />
+                            <Input
+                                id="reimpFolio"
+                                placeholder="{i18n>phFolio11}"
+                                width="200px"
+                            />
+                            
+                            
+                            <Label
+                                text="{i18n>labelFolioFinal}"
+                                labelFor="reimpFolioFinal"
+                                class="sapUiSmallMarginTop"
+                            />
+                            <HBox >
+                            <Input
+                                id="reimpFolioFinal"
+                                placeholder="{i18n>phFolioFinal}"
+                                width="200px"
+                            />
+                            <Button id="buttonList" icon="sap-icon://generate-shortcut" press="onPressButtonList"
+                            />
+                            </HBox>
+                            <Button
+                                text="{i18n>btnReimprimir}"
+                                press="onReimprimir"
+                                class="sapUiSmallMarginTop"
+                                type="Emphasized"
+                            />
+                        </VBox>
+
+                    </IconTabFilter>
+
+                    <!-- Partición -->
+                     <!-- <IconTabFilter
+                        text="{i18n>tabParticion}"
+                        key="particion"
+                    >
+                        <VBox class="sapUiSmallMargin" >
+                            <Label
+                                text="{i18n>labelFolio}"
+                                labelFor="partFolio"
+                            />
+                            <Input
+                                id="partFolio"
+                                placeholder="{i18n>phFolio11}"
+                                width="200px"
+                            />
+
+                            <Label
+                                text="{i18n>labelCantidad1}"
+                                labelFor="cant1"
+                                class="sapUiSmallMarginTop"
+                            />
+                            <Input
+                                id="cant1"
+                                type="Number"
+                                placeholder="{i18n>phCantidad1}"
+                                width="200px"
+                            />
+
+                            <Label
+                                text="{i18n>labelCantidad2}"
+                                labelFor="cant2"
+                                class="sapUiSmallMarginTop"
+                            />
+                            <Input
+                                id="cant2"
+                                type="Number"
+                                placeholder="{i18n>phCantidad2}"
+                                width="200px"
+                            />
+
+                            <Button
+                                text="{i18n>btnParticionar}"
+                                press="onParticionar"
+                                class="sapUiSmallMarginTop"
+                                type="Emphasized"
+                                
+                            />
+                        </VBox>
+                    </IconTabFilter>  -->
+
+                    <!-- Unificación -->
+                     <!-- <IconTabFilter
+                        text="{i18n>tabUnificacion}"
+                        key="unificacion"
+                    >
+                        <VBox class="sapUiSmallMargin">
+                            <Label
+                                text="{i18n>labelFolio1}"
+                                labelFor="uniFolio1"
+                            />
+                            <Input
+                                id="uniFolio1"
+                                placeholder="{i18n>phFolio1}"
+                                width="200px"
+                            />
+
+                            <Label
+                                text="{i18n>labelFolio2}"
+                                labelFor="uniFolio2"
+                                class="sapUiSmallMarginTop"
+                            />
+                            <Input
+                                id="uniFolio2"
+                                placeholder="{i18n>phFolio2}"
+                                width="200px"
+                            />
+
+                            <Button
+                                text="{i18n>btnUnificar}"
+                                press="onUnificar"
+                                class="sapUiSmallMarginTop"
+                                type="Emphasized"
+                            />
+                        </VBox>
+                    </IconTabFilter>  -->
+                </items>
+            </IconTabBar>
+        </content>
+    </Page>
+</mvc:View>

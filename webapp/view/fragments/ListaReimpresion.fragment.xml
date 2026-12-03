@@ -1,0 +1,62 @@
+<core:FragmentDefinition
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core"
+>
+    <Dialog
+        id="dlgInvoices"
+        title="{i18n>handUnitList}"
+        draggable="true"
+        resizable="false"
+        contentWidth="50%"
+    >
+        <VBox class="sapUiResponsiveMargin">
+            <Text
+                text="{i18n>limiteHU}"
+                wrapping="true"
+            />
+
+            <HBox
+                width="100%"
+                alignItems="Center"
+                renderType="Bare"
+            >
+                <MultiInput
+                    id="multiInputList"
+                    width="100%"
+                    placeholder="Pegar lista de Hand Units"
+                    liveChange="onInvoicesLiveChange"
+                >
+                    <layoutData>
+                        <FlexItemData growFactor="1" />
+                    </layoutData>
+                </MultiInput>
+
+                <Button
+                    icon="sap-icon://clear-filter"
+                    press="_resetInvoices"
+                    class="sapUiTinyMarginBegin"
+                />
+            </HBox>
+
+            <Text
+                id="contadorHU"
+                text="{i18n>contadorItems}"
+            />
+        </VBox>
+
+        <beginButton>
+            <Button
+                text="Aceptar"
+                type="Emphasized"
+                press="onPrintList"
+            />
+        </beginButton>
+
+        <endButton>
+            <Button
+                text="Cancelar"
+                press="onCloseInvoicesDialog"
+            />
+        </endButton>
+    </Dialog>
+</core:FragmentDefinition>
